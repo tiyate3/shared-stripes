@@ -1612,9 +1612,10 @@ export default function App() {
         {/* Phone frame */}
         <div
           style={{
-            width: 390,
-            height: 844,
-            borderRadius: 52,
+            width: "min(100vw, 390px)",
+            height: "100dvh",
+            maxHeight: 844,
+            borderRadius: "clamp(0px, 8vw, 52px)",
             backgroundColor: "#060D1B",
             border: "1.5px solid rgba(255,255,255,0.12)",
             boxShadow: "0 0 0 1px rgba(0,0,0,0.6), 0 0 60px rgba(0,166,166,0.1), 0 40px 100px rgba(0,0,0,0.85)",
@@ -1647,7 +1648,7 @@ export default function App() {
         </div>
 
         {/* Screen selector */}
-        <div className="flex flex-col gap-1.5 pt-20 flex-shrink-0">
+        <div className="hidden md:flex flex-col gap-1.5 pt-20 flex-shrink-0">
           <div className="text-white/25 font-bold uppercase tracking-widest mb-1.5" style={{ fontSize: 9 }}>Screens</div>
           {SELECTOR_SCREENS.map(s => (
             <button
