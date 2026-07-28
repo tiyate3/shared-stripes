@@ -1588,17 +1588,17 @@ export default function App() {
 
   return (
     <div
-      className="min-h-screen flex flex-col items-center justify-center py-8 px-4 relative overflow-hidden"
+      className="min-h-[100dvh] md:min-h-screen flex flex-col items-center justify-center md:py-8 md:px-4 relative overflow-hidden"
       style={{ background: "#0A2342", fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif" }}
     >
       <div className="absolute inset-0 pointer-events-none" style={{
         backgroundImage: "repeating-linear-gradient(-45deg, transparent, transparent 22px, rgba(0,166,166,0.025) 22px, rgba(0,166,166,0.025) 24px)",
       }} />
-      <div className="absolute inset-0 pointer-events-none flex items-center justify-center">
+      <div className="absolute inset-0 pointer-events-none hidden md:flex items-center justify-center">
         <div className="rounded-full" style={{ width: 600, height: 600, background: "radial-gradient(circle, rgba(0,166,166,0.06) 0%, transparent 65%)" }} />
       </div>
 
-      <div className="relative flex items-center gap-3 mb-5">
+      <div className="relative hidden md:flex items-center gap-3 mb-5">
         <ZebraLogo size={34} />
         <div>
           <div className="text-white font-bold" style={{ fontSize: 20, fontFamily: "'Instrument Serif', serif", letterSpacing: -0.3 }}>
@@ -1608,7 +1608,7 @@ export default function App() {
         </div>
       </div>
 
-      <div className="relative flex items-start gap-5">
+      <div className="relative flex items-start gap-5 w-full md:w-auto justify-center">
         {/* Phone frame */}
         <div
           style={{
